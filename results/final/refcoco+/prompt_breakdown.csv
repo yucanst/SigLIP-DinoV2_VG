@@ -1,0 +1,43 @@
+tag,group_type,group,n,mean_iou,acc@0.5
+refcoco+_untrained_siglip_v1,color,has color word,3538,0.24024915962846957,0.0782928208027134
+refcoco+_untrained_siglip_v1,color,no color word,7077,0.2658151662826245,0.11332485516461778
+refcoco+_untrained_siglip_v1,length,long (>=10),154,0.16702892528484006,0.006493506493506494
+refcoco+_untrained_siglip_v1,length,medium (6-9),1473,0.19680278809350402,0.048200950441276307
+refcoco+_untrained_siglip_v1,length,short (<=5 words),8988,0.2687541719172299,0.11203827325322653
+refcoco+_untrained_siglip_v1,spatial,has spatial word,939,0.1862508647964079,0.03514376996805112
+refcoco+_untrained_siglip_v1,spatial,no spatial word,9676,0.26418829025463336,0.10810252170318313
+refcoco+_untrained_siglip2,color,has color word,3538,0.2357826671669567,0.07603165630299605
+refcoco+_untrained_siglip2,color,no color word,7077,0.2743793083918401,0.13240073477462203
+refcoco+_untrained_siglip2,length,long (>=10),154,0.16292382100621214,0.012987012987012988
+refcoco+_untrained_siglip2,length,medium (6-9),1473,0.1966511288143123,0.048200950441276307
+refcoco+_untrained_siglip2,length,short (<=5 words),8988,0.27383445268661627,0.12605696484201157
+refcoco+_untrained_siglip2,spatial,has spatial word,939,0.18989341755802283,0.04472843450479233
+refcoco+_untrained_siglip2,spatial,no spatial word,9676,0.26846543229007463,0.12029764365440264
+refcoco+_untrained_fused,color,has color word,3538,0.2586090001457941,0.0975127190503109
+refcoco+_untrained_fused,color,no color word,7077,0.2977606009217219,0.1629221421506288
+refcoco+_untrained_fused,length,long (>=10),154,0.1786796326640171,0.032467532467532464
+refcoco+_untrained_fused,length,medium (6-9),1473,0.2075810485650031,0.05023761031907671
+refcoco+_untrained_fused,length,short (<=5 words),8988,0.2991685433102289,0.15787716955941256
+refcoco+_untrained_fused,spatial,has spatial word,939,0.20443864388667646,0.05324813631522897
+refcoco+_untrained_fused,spatial,no spatial word,9676,0.29250129481492937,0.1496486151302191
+refcoco+_trained_siglip,color,has color word,3538,0.46715949932145867,0.5138496325607688
+refcoco+_trained_siglip,color,no color word,7077,0.4663222298237531,0.49583156704818426
+refcoco+_trained_siglip,length,long (>=10),154,0.28693827433366476,0.2012987012987013
+refcoco+_trained_siglip,length,medium (6-9),1473,0.3332923881181478,0.2926001357773252
+refcoco+_trained_siglip,length,short (<=5 words),8988,0.49152698566050346,0.5412772585669782
+refcoco+_trained_siglip,spatial,has spatial word,939,0.34258170053610804,0.28753993610223644
+refcoco+_trained_siglip,spatial,no spatial word,9676,0.4786366796464051,0.5226333195535345
+refcoco+_trained_dino,color,has color word,3538,0.44750543432877166,0.48671565856416055
+refcoco+_trained_dino,color,no color word,7077,0.46998849828247213,0.5109509679242616
+refcoco+_trained_dino,length,long (>=10),154,0.2845417253654934,0.23376623376623376
+refcoco+_trained_dino,length,medium (6-9),1473,0.3415180924203556,0.30685675492192804
+refcoco+_trained_dino,length,short (<=5 words),8988,0.4853701883799265,0.5396083667111704
+refcoco+_trained_dino,spatial,has spatial word,939,0.3352972441369021,0.2854100106496273
+refcoco+_trained_dino,spatial,no spatial word,9676,0.4748386437325029,0.5239768499379909
+refcoco+_trained_combined,color,has color word,3538,0.477294216950777,0.534200113058225
+refcoco+_trained_combined,color,no color word,7077,0.47643766359576384,0.5130705101031511
+refcoco+_trained_combined,length,long (>=10),154,0.30867491368478006,0.2727272727272727
+refcoco+_trained_combined,length,medium (6-9),1473,0.3426293665555449,0.3319755600814664
+refcoco+_trained_combined,length,short (<=5 words),8988,0.5015784703154534,0.5551846906987093
+refcoco+_trained_combined,spatial,has spatial word,939,0.34691689318505686,0.329073482428115
+refcoco+_trained_combined,spatial,no spatial word,9676,0.4893201035694813,0.5386523356758991

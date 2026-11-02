@@ -1,0 +1,12 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local datasets and extracted feature caches
+/train2014/
+/cache/
+
+# Downloaded models and trained checkpoints
+*.pt

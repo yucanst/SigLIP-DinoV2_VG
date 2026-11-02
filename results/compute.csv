@@ -1,0 +1,10 @@
+config,latency_ms,weight_mb,compression_ratio
+dino-fp16_siglip-fp16,20.31,880.8,1.0
+dino-fp16_siglip-int8,113.749,713.7,1.234
+dino-fp16_siglip-nf4,36.916,630.2,1.398
+dino-int8_siglip-fp16,67.814,799.8,1.101
+dino-int8_siglip-int8,158.86,632.7,1.392
+dino-int8_siglip-nf4,86.532,549.2,1.604
+dino-nf4_siglip-fp16,29.347,759.3,1.16
+dino-nf4_siglip-int8,120.922,592.2,1.487
+dino-nf4_siglip-nf4,43.534,508.7,1.732
